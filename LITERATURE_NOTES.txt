@@ -1,0 +1,34 @@
+PRIMARY LITERATURE FOR THE MODEL INVENTORY
+Research checked in the preceding discussion. These notes distinguish cardiac work from neuronal evidence. Full articles are linked, not reproduced. No numerical cardiac threshold is proposed as a neuronal classification rule.
+
+1. Gaur N, Hof T, Haissaguerre M, Vigmond EJ. Propagation Failure by TRPM4 Overexpression. Biophysical Journal 116(3):469-476 (2019). DOI 10.1016/j.bpj.2018.11.3137.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC6372197/
+Author-hosted PDF: https://rhythm-network.ihu-liryc.fr/doc/2019_%20Ed%20Vigmond%20_Biophysical%20Journal.pdf
+Cardiac Purkinje-cell and cable simulations. They fitted voltage/Ca-dependent TRPM4 and approximately preserved the starting AP by replacing an equivalent combination of existing currents. Higher expression produced EADs/repolarization failure; heterogeneous channel distribution changed conduction outcomes. TRPM4 is monovalent-permeable and Ca-activated, not Ca-permeable. The useful methodological questions are baseline preservation, formulation provenance and sensitivity to electrical loading. Do not import their cardiac conductance values, current-replacement fractions or expression thresholds into a neuron without justification. Check the original equations and units before implementing; PDF text extraction can confuse micro- and millimolar symbols.
+
+2. Campos FO et al., including Vigmond EJ. Stochastic spontaneous calcium release events trigger premature ventricular complexes by overcoming electrotonic load. Cardiovascular Research 107:175-183 (2015). DOI 10.1093/cvr/cvv149.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC4560047/
+Stochastic calcium-release events were embedded in a rabbit ventricular/Purkinje model to study DAD-triggered activity and source/sink constraints. This supports asking whether a local depolarization survives its electrical load. It does not establish store release as the cause of neuronal DAD-like waveforms.
+
+3. Hu Y et al. Uncovering the arrhythmogenic potential of TRPM4 activation in atrial-derived HL-1 cells using novel recording and numerical approaches. Cardiovascular Research 113:1243-1255 (2017). DOI 10.1093/cvr/cvx117.
+https://pubmed.ncbi.nlm.nih.gov/28898995/
+This is a different group, not a Vigmond paper. Electrophysiology and modeling connected TRPM4 activation with delayed repolarization and EADs. Measured calcium sensitivity depended on recording configuration. Relevant for choosing and auditing a channel formulation, rather than assuming a universal calcium Kd or kinetic scheme.
+
+4. Hof T et al. TRPM4 non-selective cation channels influence action potentials in rabbit Purkinje fibres. Journal of Physiology 594:295-306 (2016).
+https://pmc.ncbi.nlm.nih.gov/articles/PMC4713752/
+Experimental cardiac context cited by the TRPM4 modeling literature. Pharmacological evidence and its specificity limitations must be considered in the original paper; it is not direct neuronal subtype validation.
+
+5. Wang R, Qu Z, Huang X. Dissecting the roles of calcium cycling and its coupling with voltage in the genesis of early afterdepolarizations in cardiac myocyte models. PLOS Computational Biology 20:e1011930 (2024).
+https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011930
+Model analysis separates voltage-driven, calcium-driven and coupled-feedback EAD mechanisms. It motivates controlled voltage/calcium/gating interventions instead of relying only on which signal rises first. These are model-specific causal tests, not a shortcut from waveform timing to a physiological mechanism.
+
+6. Song Z et al. Calcium-Voltage Coupling in the Genesis of Early and Delayed Afterdepolarizations in Cardiac Myocytes. Biophysical Journal 108:1908-1921 (2015). DOI 10.1016/j.bpj.2015.03.011.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC4407256/
+Calcium-voltage feedback can alter the relationships between EADs, calcium loading and DADs. Retain the distinction between waveform phase and underlying dynamics, and between cardiac calcium-store models and the actual neuronal implementation under study.
+
+7. Vaasjo LO et al. Dendritic Inhibition Terminates Plateau Potentials in CA1 Pyramidal Neurons. Journal of Neuroscience 46:e1540252026 (2026). DOI 10.1523/JNEUROSCI.1540-25.2026.
+https://pubmed.ncbi.nlm.nih.gov/41997873/
+Mouse CA1 experiments and a VGCC/SK model address all-or-none plateau termination and changing susceptibility to inhibition. VGCCs were necessary for plateaus, and SK blockade prolonged them. This is a relevant neuronal foundation for timed termination/reinitiation tests. It does not by itself establish the mechanisms of the human EAD/DAD labels in this package.
+
+NEXT QUESTIONS FOR THE EXISTING MODEL
+Are the compartments and calcium pools mapped to actual physical domains? Does the TRPM formulation have a documented source? Can both waveform types emerge from one neuron parameter set? Does a secondary rise persist when post-induction calcium, VGCC recovery or coupling is selectively controlled? Does the apparent somatic recovery agree with the dendritic state? Only after these questions should model complexity be expanded.

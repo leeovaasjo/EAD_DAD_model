@@ -1,0 +1,64 @@
+{
+  "package_date": "2026-11-29",
+  "raw_abf_files": 33,
+  "unique_neurons": 33,
+  "exported_full_sweeps": 40,
+  "saved_sweep_documents": 34,
+  "saved_event_counts": {
+    "Unclassifiable": 1,
+    "AP": 23,
+    "PPT": 17,
+    "EAD": 9,
+    "TRP": 16,
+    "ADP": 24,
+    "Unsure": 5,
+    "Borderline": 5,
+    "DAD": 10,
+    "EPSP": 3
+  },
+  "annotation_snapshot_status": "LATEST_AVAILABLE_PROJECT_BACKUP_NOT_CERTIFIED_CURRENT",
+  "pilot_targets": 28,
+  "queue_items": 23,
+  "queue_event_ids_missing_in_backup": 1,
+  "descriptive_event_measurements": 65,
+  "measurement_errors": 0,
+  "raw_abf_bytes": 54866432,
+  "label_changes": [
+    {
+      "cell": "20250219SC7",
+      "event_id": "calibration-ED16",
+      "previous_label": "DAD",
+      "latest_available_label": "Borderline"
+    },
+    {
+      "cell": "20250530SC3",
+      "event_id": "calibration-ED12",
+      "previous_label": "EAD",
+      "latest_available_label": "Borderline"
+    },
+    {
+      "cell": "20250821SC4",
+      "event_id": "calibration-ED24",
+      "previous_label": "EAD",
+      "latest_available_label": "ADP"
+    }
+  ],
+  "event_global_landmarks_confirmed_count": 0,
+  "no_sources_modified": true,
+  "portable_measurement_checks": [
+    {
+      "event_id": "calibration-ED08",
+      "idi_ms": 98.9,
+      "expected_historical_idi_ms": 98.9,
+      "landmarks_not_upgraded": true,
+      "runner_succeeded": true
+    },
+    {
+      "event_id": "calibration-ED13",
+      "idi_ms": 409.90000000000003,
+      "expected_historical_idi_ms": 409.9,
+      "landmarks_not_upgraded": true,
+      "runner_succeeded": true
+    }
+  ]
+}

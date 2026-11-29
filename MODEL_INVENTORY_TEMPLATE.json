@@ -1,0 +1,32 @@
+{
+  "instructions": "Fill from the existing model source and verified outputs. null means unknown/unreported, not zero. Include additional mechanisms or pools rather than forcing this shape.",
+  "model_identity": {
+    "name": null,
+    "source_version": null,
+    "neuron_version": null,
+    "python_version": null,
+    "operating_system": null,
+    "run_command": null,
+    "temperature_degC": null,
+    "solver": null,
+    "dt_ms": null,
+    "cvode_tolerances": null,
+    "initialization": null,
+    "random_seeds": null
+  },
+  "compartments": [],
+  "connections": [],
+  "calcium_pools": [],
+  "mechanisms": [],
+  "stimulus_protocols": [],
+  "fitted_recordings": [],
+  "held_out_recordings": [],
+  "objective_function": null,
+  "parameter_bounds": null,
+  "manual_adjustments": null,
+  "demonstrated_behaviors": [],
+  "exported_runs": [],
+  "validation_checks": [],
+  "unknowns": [],
+  "candidate_next_tests": []
+}

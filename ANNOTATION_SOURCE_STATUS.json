@@ -1,0 +1,16 @@
+{
+  "packaged_date": "2026-11-29",
+  "annotation_status": "LATEST_AVAILABLE_PROJECT_BACKUP_NOT_CERTIFIED_CURRENT",
+  "annotation_backup_file_mtime_utc": "2026-11-20T17:10:37.409361+00:00",
+  "analysis_snapshot_captured_utc": "20261120T150359Z",
+  "backup_sweep_documents": 34,
+  "accessible_database_check": {
+    "recordings": 4,
+    "sweep_documents": 21,
+    "latest_update": "2026-11-16T01:29:47+00:00",
+    "decision": "Older than project backup; not merged or promoted to current"
+  },
+  "service_check": "Local API could not be reached during packaging; later user annotations cannot be certified.",
+  "annotation_backup_authority": "Deployment verification confirms guide installation did not change these saved annotations.",
+  "precedence": "Use the normalized backup for saved labels in this package; historical reports retain their own earlier labels. Never promote proposals to confirmed landmarks."
+}
